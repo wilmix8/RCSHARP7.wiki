@@ -5,7 +5,7 @@ Welcome to the RCSHARP7 wiki!
 
 RCSHARP7  is  for  Remote web application   with  RCSHARP using  JDollar p.l which  is  invented  by
 
- wilmix jemin j  in year  2017.
+ wilmix jemin j  in year  2017.it  is  Ranked as NO:6.
 
 WEB14
 ======
@@ -115,4 +115,3 @@ RCSHARP (PART1)  consists  of  Modules   web2,web3,web4,web6,web7,web8,web9,web1
 which is  invented in   JDollar  P.L  by  wilmix  jemin  j  at  year  2017.
 
 Note: This   is   for  Dotnet Professionals.
-
