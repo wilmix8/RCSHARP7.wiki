@@ -2,10 +2,15 @@ Welcome to the RCSHARP7 wiki!
 =============================
 
 
+RCSHARP7  is a  ProgrammingLanguage focused for  Remote web application   with  RCSHARP using  JDollar p.l which  is  
 
-RCSHARP7  is  for  Remote web application   with  RCSHARP using  JDollar p.l which  is  invented  by
+invented  by wilmix jemin j  in  J$JWEB year  2017.
 
- wilmix jemin j  in year  2017.it  is  Ranked as NO:6.
+
+RCSHARP7  has   modules  like
+
+a)  NSTAR b)  RDOTNET  and  many more
+
 
 WEB14
 ======
